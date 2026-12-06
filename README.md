@@ -1,6 +1,6 @@
 <div align="center">
 
-# KAUÃ RONALDO
+# KAU&#227; RONALDO
 
 **CYBERSECURITY STUDENT · BLUE TEAM · SOC**
 
