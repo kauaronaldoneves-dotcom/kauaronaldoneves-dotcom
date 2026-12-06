@@ -1,13 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-<defs>
-  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090b18"/><stop offset=".55" stop-color="#171039"/><stop offset="1" stop-color="#250b2c"/></linearGradient>
-  <linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".55" stop-color="#d946ef"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
-</defs>
-<rect width="1200" height="300" rx="22" fill="url(#g)"/>
-<g stroke="#6d28d9" stroke-opacity=".28"><path d="M0 0V300"/><path d="M40 0V300"/><path d="M80 0V300"/><path d="M120 0V300"/><path d="M160 0V300"/><path d="M200 0V300"/><path d="M240 0V300"/><path d="M280 0V300"/><path d="M320 0V300"/><path d="M360 0V300"/><path d="M400 0V300"/><path d="M440 0V300"/><path d="M480 0V300"/><path d="M520 0V300"/><path d="M560 0V300"/><path d="M600 0V300"/><path d="M640 0V300"/><path d="M680 0V300"/><path d="M720 0V300"/><path d="M760 0V300"/><path d="M800 0V300"/><path d="M840 0V300"/><path d="M880 0V300"/><path d="M920 0V300"/><path d="M960 0V300"/><path d="M1000 0V300"/><path d="M1040 0V300"/><path d="M1080 0V300"/><path d="M1120 0V300"/><path d="M1160 0V300"/><path d="M1200 0V300"/></g>
-<g fill="none" stroke="url(#t)" stroke-width="2" opacity=".8"><path d="M650 0L850 150 1050 20 1200 110"/><path d="M700 300L900 140 1100 280 1200 210"/><circle cx="850" cy="150" r="90"/><circle cx="850" cy="150" r="125" stroke-dasharray="5 10"/></g>
-<text x="70" y="125" fill="url(#t)" font-family="Consolas,monospace" font-size="64" font-weight="bold">KRN</text>
-<text x="74" y="175" fill="#e5e7eb" font-family="Consolas,monospace" font-size="24">LEARN · BUILD · DEFEND</text>
-<text x="74" y="225" fill="#94a3b8" font-family="Consolas,monospace" font-size="17">CYBERSECURITY / BLUE TEAM / SOC</text>
-<text x="930" y="125" fill="#c4b5fd" font-family="Consolas,monospace" font-size="18">NETWORKS</text><text x="930" y="160" fill="#c4b5fd" font-family="Consolas,monospace" font-size="18">PYTHON</text><text x="930" y="195" fill="#c4b5fd" font-family="Consolas,monospace" font-size="18">LINUX</text>
-</svg>
+
+<div align="center">
+  <img
+    src="./assets/profile-banner.png"
+    alt="Banner de apresentação — Kauã Ronaldo"
+    width="100%"
+  />
+</div>
