@@ -1,0 +1,15 @@
+{
+  "name": "Kauã Ronaldo",
+  "github_username": "kauaronaldoneves-dotcom",
+  "headline": "Estudante de Cibersegurança | Blue Team | SOC",
+  "about": "Estudante de Cibersegurança interessado em segurança defensiva, redes, Linux e Python.",
+  "focus": ["Segurança defensiva", "Blue Team", "Operações SOC", "Redes", "Linux", "Python"],
+  "currently_learning": ["Cisco Networking Basics", "Redes", "Python", "Linux"],
+  "featured_project": {
+    "name": "SentinelLab AI",
+    "repository": "https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI",
+    "description": "Mini-SIEM educacional em Python para análise de eventos, detecção de padrões suspeitos e apoio à investigação SOC com IA.",
+    "technologies": ["Python", "Streamlit", "Pandas", "Pytest", "MITRE ATT&CK", "Groq SDK"]
+  },
+  "location": "Brasil"
+}

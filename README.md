@@ -1,10 +1,9 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Kauã Ronaldo — Cybersecurity" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Kauã Ronaldo — Learn, Build, Defend" width="100%" />
 </div>
 
-<h1 align="center">Olá 👋, eu sou Kauã Ronaldo</h1>
-
-<h3 align="center">Estudante de Cibersegurança · Segurança Defensiva · SOC</h3>
+<h1 align="center">Kauã Ronaldo</h1>
+<h3 align="center">Estudante de Cibersegurança · Blue Team · SOC</h3>
 
 <p align="center">
   Aprendendo, construindo e documentando projetos para transformar conhecimento em prática.
@@ -12,7 +11,7 @@
 
 ---
 
-## 🧑‍💻 Sobre mim
+## whoami
 
 Sou estudante de **Cibersegurança**, com interesse em segurança defensiva, redes, Linux e desenvolvimento com Python.
 
@@ -20,13 +19,13 @@ Gosto de aprender colocando a mão na massa: entender um conceito, testar em lab
 
 Atualmente, estou fortalecendo meus fundamentos de redes e Python enquanto desenvolvo o **SentinelLab AI**.
 
-## 🚀 Projeto em destaque
+## Projeto em destaque
 
 ### [SentinelLab AI](https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI)
 
 **Mini-SIEM educacional em Python** que demonstra um fluxo básico de análise defensiva: ingestão de eventos de autenticação, detecção baseada em regras, enriquecimento de alertas e apoio à triagem com um dashboard Streamlit e integração opcional com IA.
 
-**O que já foi implementado**
+**Funcionalidades**
 - Leitura, parsing e validação de eventos de autenticação.
 - Detecção de múltiplas falhas por conta e falhas distribuídas por origem.
 - Enriquecimento temporal e classificação de endereços IP.
@@ -44,7 +43,7 @@ Atualmente, estou fortalecendo meus fundamentos de redes e Python enquanto desen
 
 <sub>Projeto de laboratório e portfólio. Não é um SIEM empresarial nem realiza monitoramento contínuo ou contenção automática; os resultados da IA exigem revisão humana.</sub>
 
-## 🧰 Tecnologias e ferramentas
+## Stack e ferramentas
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -58,7 +57,7 @@ Atualmente, estou fortalecendo meus fundamentos de redes e Python enquanto desen
   <img src="https://img.shields.io/badge/Groq%20SDK-202020?style=for-the-badge" alt="Groq SDK" />
 </p>
 
-## 📚 Formação e estudos
+## Formação e estudos
 
 - **Curso introdutório de Cibersegurança** — concluído.
 - **Cisco Networking Basics** — em andamento.
@@ -66,31 +65,21 @@ Atualmente, estou fortalecendo meus fundamentos de redes e Python enquanto desen
 
 As áreas e ferramentas acima representam estudos e prática em projetos pessoais, não experiência profissional ou domínio avançado.
 
-## 📊 GitHub Stats
+## GitHub
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=kauaronaldoneves-dotcom&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub" width="100%" />
 </div>
 
-## 📈 Atividade
-
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=kauaronaldoneves-dotcom&theme=github-compact&hide_border=true&area=true" alt="Gráfico de atividade no GitHub" width="100%" />
 </div>
 
-## 🤝 Conecte-se
+## Conecte-se
 
-<p>
-  <a href="https://github.com/kauaronaldoneves-dotcom">
-    <img src="https://img.shields.io/badge/GitHub-Kau%C3%A3%20Ronaldo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Perfil no GitHub" />
-  </a>
-  <a href="https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI">
-    <img src="https://img.shields.io/badge/Projeto-SentinelLab%20AI-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="SentinelLab AI" />
-  </a>
-</p>
+- [GitHub](https://github.com/kauaronaldoneves-dotcom)
+- [SentinelLab AI](https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI)
 
 ---
 
-<p align="center">
-  <sub>Construindo conhecimento, um projeto de cada vez.</sub>
-</p>
+<p align="center"><sub>LEARN · BUILD · DEFEND</sub></p>
