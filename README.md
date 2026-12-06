@@ -1,112 +1,96 @@
 <div align="center">
-  <img src="./assets/windows-xp-header.svg" alt="Kauã Ronaldo — Windows XP Classic Edition" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Kauã Ronaldo — Cybersecurity" width="100%" />
 </div>
 
-<br/>
+<h1 align="center">Olá 👋, eu sou Kauã Ronaldo</h1>
 
-<div align="center">
-  <a href="https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI">
-    <img src="./assets/xp-window-readme.svg" alt="Janela do Windows XP Explorer — apresentação de Kauã Ronaldo" width="100%" />
-  </a>
-</div>
+<h3 align="center">Estudante de Cibersegurança · Segurança Defensiva · SOC</h3>
 
-<br/>
-
-<table width="100%" border="0" cellpadding="0" cellspacing="8">
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/xp-window-languages.svg" alt="Propriedades do sistema — linguagens Python e Shell" width="100%" />
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/xp-window-tech.svg" alt="Painel de Controle — tecnologias e ferramentas" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI">
-        <img src="./assets/xp-window-projects.svg" alt="Windows Explorer — projeto SentinelLab AI" width="100%" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/xp-window-activity.svg" alt="Gerenciador de Tarefas do Windows XP — painel ilustrativo do portfólio" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI">
-    <img src="./assets/xp-taskbar.svg" alt="Barra de tarefas Windows XP Classic" width="100%" />
-  </a>
-</div>
+<p align="center">
+  Aprendendo, construindo e documentando projetos para transformar conhecimento em prática.
+</p>
 
 ---
 
-## Sobre mim
+## 🧑‍💻 Sobre mim
 
-Olá! Sou **Kauã Ronaldo**, estudante de cibersegurança e tecnologia. Tenho interesse em segurança defensiva, redes e desenvolvimento com Python. Gosto de aprender construindo: estudar um conceito, testar na prática, registrar o que descobri e transformar isso em projetos.
+Sou estudante de **Cibersegurança**, com interesse em segurança defensiva, redes, Linux e desenvolvimento com Python.
 
-Atualmente, estou fortalecendo meus fundamentos de redes, Linux e Python, enquanto desenvolvo o **SentinelLab AI**.
+Gosto de aprender colocando a mão na massa: entender um conceito, testar em laboratório, analisar os resultados e registrar o que construí. Meu objetivo é desenvolver uma base técnica consistente para evoluir na área de **Blue Team e operações de SOC**.
 
-## Projeto em destaque
+Atualmente, estou fortalecendo meus fundamentos de redes e Python enquanto desenvolvo o **SentinelLab AI**.
+
+## 🚀 Projeto em destaque
 
 ### [SentinelLab AI](https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI)
 
-Mini-SIEM educacional em Python para analisar eventos de autenticação, identificar padrões de falhas, enriquecer alertas e apoiar investigações SOC por meio de um dashboard Streamlit e triagem assistida por IA.
+**Mini-SIEM educacional em Python** que demonstra um fluxo básico de análise defensiva: ingestão de eventos de autenticação, detecção baseada em regras, enriquecimento de alertas e apoio à triagem com um dashboard Streamlit e integração opcional com IA.
 
-**O que o projeto demonstra**
+**O que já foi implementado**
 - Leitura, parsing e validação de eventos de autenticação.
 - Detecção de múltiplas falhas por conta e falhas distribuídas por origem.
 - Enriquecimento temporal e classificação de endereços IP.
 - Mapeamentos MITRE ATT&CK quando existem evidências suficientes.
-- Persistência local de alertas em JSON, com deduplicação.
-- Dashboard Streamlit, correlação determinística e triagem iniciada pelo operador com Groq.
-- Testes automatizados com mocks para a integração de IA.
-
-**Tecnologias utilizadas no projeto**
+- Persistência local de alertas em JSON e deduplicação.
+- Dashboard Streamlit com filtros, gráficos e exportação de relatório.
+- Correlação determinística e triagem iniciada pelo operador com IA via Groq.
+- Testes automatizados para os componentes principais e integração de IA simulada.
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
-  <img src="https://img.shields.io/badge/Groq_SDK-202020?style=flat-square" alt="Groq SDK" />
-  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-34495E?style=flat-square" alt="MITRE ATT&CK" />
+  <a href="https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI">
+    <img src="https://img.shields.io/badge/VER%20PROJETO-SentinelLab%20AI-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Ver SentinelLab AI no GitHub" />
+  </a>
 </p>
 
-> **Escopo e limites:** o SentinelLab AI é um laboratório de aprendizagem e portfólio, não um SIEM empresarial ou serviço de monitoramento em produção. Não faz monitoramento contínuo, contenção, execução de comandos nem consultas externas de reputação ou geolocalização. A saída da IA precisa ser revisada por uma pessoa.
+<sub>Projeto de laboratório e portfólio. Não é um SIEM empresarial nem realiza monitoramento contínuo ou contenção automática; os resultados da IA exigem revisão humana.</sub>
 
-## Conhecimentos e ferramentas
+## 🧰 Tecnologias e ferramentas
 
-- **Cibersegurança:** fundamentos de segurança defensiva e investigação de eventos.
-- **Redes:** estudos de fundamentos de networking, incluindo Cisco Networking Basics.
-- **Programação:** Python aplicado a exercícios e projetos práticos.
-- **Ambiente:** Linux, terminal, Git e GitHub.
-- **Ferramentas do projeto:** Streamlit, Pandas, Pytest e Groq SDK.
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
+  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-34495E?style=for-the-badge" alt="MITRE ATT&CK" />
+  <img src="https://img.shields.io/badge/Groq%20SDK-202020?style=for-the-badge" alt="Groq SDK" />
+</p>
 
-As tecnologias e áreas listadas representam ferramentas utilizadas ou estudadas nos meus projetos e na minha trilha de aprendizagem; não representam, por si só, experiência profissional ou domínio avançado.
+## 📚 Formação e estudos
 
-## Formação e evolução
+- **Curso introdutório de Cibersegurança** — concluído.
+- **Cisco Networking Basics** — em andamento.
+- **Python, Linux e fundamentos de redes** — prática e aprendizado contínuos.
 
-- Curso introdutório de Cibersegurança — concluído.
-- Estudos de Cisco Networking Basics — em andamento.
-- Desenvolvimento prático do SentinelLab AI — em evolução contínua.
+As áreas e ferramentas acima representam estudos e prática em projetos pessoais, não experiência profissional ou domínio avançado.
 
-## Próximos passos
+## 📊 GitHub Stats
 
-- Aprofundar fundamentos de redes e segurança defensiva.
-- Evoluir na programação Python e nos testes automatizados.
-- Aprimorar documentação e demonstrações práticas.
-- Construir novos laboratórios para exercitar conceitos de SOC e SIEM.
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kauaronaldoneves-dotcom&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub" width="100%" />
+</div>
 
-## Contato
+## 📈 Atividade
 
-- **GitHub:** [kauaronaldoneves-dotcom](https://github.com/kauaronaldoneves-dotcom)
-- **Projeto principal:** [SentinelLab AI](https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI)
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kauaronaldoneves-dotcom&theme=github-compact&hide_border=true&area=true" alt="Gráfico de atividade no GitHub" width="100%" />
+</div>
+
+## 🤝 Conecte-se
+
+<p>
+  <a href="https://github.com/kauaronaldoneves-dotcom">
+    <img src="https://img.shields.io/badge/GitHub-Kau%C3%A3%20Ronaldo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Perfil no GitHub" />
+  </a>
+  <a href="https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI">
+    <img src="https://img.shields.io/badge/Projeto-SentinelLab%20AI-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="SentinelLab AI" />
+  </a>
+</p>
 
 ---
 
-<div align="center">
-  <sub>Interface inspirada no Windows XP Classic · Desenvolvido com SVG, Markdown e HTML compatíveis com GitHub</sub>
-</div>
+<p align="center">
+  <sub>Construindo conhecimento, um projeto de cada vez.</sub>
+</p>
