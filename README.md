@@ -14,55 +14,33 @@
 
 ---
 
-## Terminal de perfil
+## Terminal — estilo Neofetch
 
 <table>
 <tr>
-<td colspan="2">
-<pre><code>kaua@github:~$ binaryfetch --profile
-[ OK ] carregando perfil...
-[ OK ] identidade e stack carregadas
-</code></pre>
-</td>
-</tr>
-<tr>
 <td width="38%" align="center" valign="middle">
-<img src="./assets/profile-character.png" width="100%" alt="Arte pixelada monocromática" />
-<sub>MONOCHROME PIXEL ART</sub>
+<img src="./assets/profile-character.png" width="100%" alt="Silhueta pixel art monocromática olhando para cima" />
 </td>
-<td width="62%" valign="top">
-
-**01 — IDENTIDADE**
-
-- **Nome:** Kauã Ronaldo
-- **Área:** Cibersegurança
-- **Foco:** Blue Team · SOC · Segurança defensiva
-- **Localização:** Brasil
-
-**02 — EM APRENDIZADO**
-
-- Cisco Networking Basics
-- Redes e protocolos
-- Python e Linux
-- Análise de logs e eventos
-
-**03 — PROJETO PRINCIPAL**
-
-**[SentinelLab AI](https://github.com/kauaronaldoneves-dotcom/SentinelLab-AI)**
-
-Mini-SIEM educacional em Python para ingestão e análise de eventos, detecção de padrões suspeitos, dashboard e apoio de IA à triagem SOC.
-
-**04 — STACK**
-
-Python · Linux · Streamlit · Pandas · Pytest · MITRE ATT&CK · Groq SDK
-
+<td width="62%" valign="middle">
+<pre><code>kaua@sentinellab
+-------------------------
+OS: Linux
+Host: Cybersecurity Lab
+User: Kauã Ronaldo
+Role: Cybersecurity Student
+Focus: Blue Team / SOC
+Network: TCP/IP
+Languages: Python
+Stack: Streamlit, Pandas, Pytest
+Tools: Git, Docker, Linux
+Project: SentinelLab AI</code></pre>
 </td>
 </tr>
 <tr>
 <td colspan="2">
-<pre><code>kaua@github:~$ whoami
+<pre><code>kaua@sentinellab:~$ whoami
 Cybersecurity student | Learning · Building · Defending
-kaua@github:~$ _</code></pre>
+kaua@sentinellab:~$ _</code></pre>
 </td>
 </tr>
 </table>
