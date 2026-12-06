@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Banner de Kauã Ronaldo — Learn, Build, Defend" />
+<img src="./assets/profile-banner.png" width="100%" alt="Banner de Kauã Ronaldo — Learn, Build, Defend" />
 
 # Kauã Ronaldo
 
@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td width="38%" align="center" valign="middle">
-<img src="https://raw.githubusercontent.com/kauaronaldoneves-dotcom/kauaronaldoneves-dotcom/preview/terminal-profile/assets/profile-artwork-bw.png" width="100%" alt="Arte pixelada monocromática" />
+<img src="./assets/profile-character.png" width="100%" alt="Arte pixelada monocromática" />
 <sub>MONOCHROME PIXEL ART</sub>
 </td>
 <td width="62%" valign="top">
